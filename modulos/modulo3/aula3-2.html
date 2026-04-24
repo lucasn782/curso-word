@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 3.2: Seleção de texto</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../assets/css/sidebar.css">
+    <link rel="stylesheet" href="../../assets/css/content.css">
+</head>
+<body>
+    <header>
+        <h1>Aula 3.2: Seleção de texto</h1>
+    </header>
+    <nav id="sidebar"></nav>
+    <main>
+        <section class="lesson-content">
+            <h2>Seleção de Texto</h2>
+            
+            <h3>Seleção básica</h3>
+            <p>Clique no início do texto, arraste até o fim mantendo o botão pressionado.</p>
+            
+            <h3>Seleção com teclado</h3>
+            <ul>
+                <li>Shift + setas: seleciona letra por letra</li>
+                <li>Shift + Ctrl + setas: seleciona palavra por palavra</li>
+                <li>Clique duplo: seleciona palavra</li>
+                <li>Clique triplo: seleciona parágrafo</li>
+            </ul>
+            
+            <h3>Seleção de tudo</h3>
+            <p>Ctrl+A: seleciona todo o documento.</p>
+            
+            <div class="example">
+                <h4>Exemplo:</h4>
+                <p>Para formatar uma frase, selecione-a primeiro e depois aplique a formatação.</p>
+            </div>
+            
+            <div class="exercise">
+                <h4>Exercício:</h4>
+                <p>Pratique diferentes formas de seleção em um documento de texto.</p>
+            </div>
+            
+            <div class="navigation">
+                <a href="aula3-1.html">Aula Anterior</a>
+                <a href="aula3-3.html">Próxima Aula</a>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026</p></footer>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/progress.js"></script>
+    <script>
+        document.querySelector('.navigation a:last-child').addEventListener('click', function() {
+            markLessonComplete('3-2');
+        });
+    </script>
+</body>
+</html>

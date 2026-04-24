@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 5.2: Listas com marcadores</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../assets/css/sidebar.css">
+    <link rel="stylesheet" href="../../assets/css/content.css">
+</head>
+<body>
+    <header>
+        <h1>Aula 5.2: Listas com marcadores</h1>
+    </header>
+    <nav id="sidebar"></nav>
+    <main>
+        <section class="lesson-content">
+            <h2>Listas com Marcadores</h2>
+            
+            <h3>Criando listas</h3>
+            <p>Clique no botão de marcadores na barra de ferramentas ou digite * + espaço.</p>
+            
+            <h3>Tipos de marcadores</h3>
+            <ul>
+                <li>• Padrão</li>
+                <li>○ Círculo</li>
+                <li>■ Quadrado</li>
+                <li>Personalizados</li>
+            </ul>
+            
+            <h3>Níveis de lista</h3>
+            <p>Use Tab para criar sub-listas.</p>
+            
+            <div class="example">
+                <h4>Exemplo:</h4>
+                <ul>
+                    <li>Item principal</li>
+                    <li>Outro item
+                        <ul>
+                            <li>Sub-item</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="exercise">
+                <h4>Exercício:</h4>
+                <p>Crie uma lista de compras com sub-categorias.</p>
+            </div>
+            
+            <div class="navigation">
+                <a href="aula5-1.html">Aula Anterior</a>
+                <a href="aula5-3.html">Próxima Aula</a>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026</p></footer>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/progress.js"></script>
+    <script>
+        document.querySelector('.navigation a:last-child').addEventListener('click', function() {
+            markLessonComplete('5-2');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 5.3: Listas numeradas</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../assets/css/sidebar.css">
+    <link rel="stylesheet" href="../../assets/css/content.css">
+</head>
+<body>
+    <header>
+        <h1>Aula 5.3: Listas numeradas</h1>
+    </header>
+    <nav id="sidebar"></nav>
+    <main>
+        <section class="lesson-content">
+            <h2>Listas Numeradas</h2>
+            
+            <h3>Criando listas numeradas</h3>
+            <p>Clique no botão de numeração ou digite 1. + espaço.</p>
+            
+            <h3>Tipos de numeração</h3>
+            <ol>
+                <li>1, 2, 3 (arábicos)</li>
+                <li>I, II, III (romanos maiúsculos)</li>
+                <li>A, B, C (letras maiúsculas)</li>
+                <li>a, b, c (letras minúsculas)</li>
+            </ol>
+            
+            <h3>Listas multiníveis</h3>
+            <p>Use Tab para criar sub-níveis.</p>
+            
+            <div class="example">
+                <h4>Exemplo:</h4>
+                <ol>
+                    <li>Passo um</li>
+                    <li>Passo dois
+                        <ol>
+                            <li>Sub-passo</li>
+                        </ol>
+                    </li>
+                </ol>
+            </div>
+            
+            <div class="exercise">
+                <h4>Exercício:</h4>
+                <p>Crie uma receita de bolo com lista numerada de passos.</p>
+            </div>
+            
+            <div class="navigation">
+                <a href="aula5-2.html">Aula Anterior</a>
+                <a href="../modulo6/index.html">Próximo Módulo</a>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026</p></footer>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/progress.js"></script>
+    <script>
+        document.querySelector('.navigation a:last-child').addEventListener('click', function() {
+            markLessonComplete('5-3');
+        });
+    </script>
+</body>
+</html>

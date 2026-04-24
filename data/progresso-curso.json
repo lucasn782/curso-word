@@ -1,0 +1,8 @@
+{
+  "resetVersion": 1,
+  "completedLessons": [],
+  "instructions": {
+    "reset": "Para resetar o progresso, deixe completedLessons vazio e aumente resetVersion.",
+    "preset": "Para predefinir progresso, adicione IDs de aulas em completedLessons, por exemplo: [\"1-1\", \"1-2\"]."
+  }
+}

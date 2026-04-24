@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 3.4: Desfazer e refazer</title>
+    <link rel="stylesheet" href="../../assets/css/styles.css">
+    <link rel="stylesheet" href="../../assets/css/sidebar.css">
+    <link rel="stylesheet" href="../../assets/css/content.css">
+</head>
+<body>
+    <header>
+        <h1>Aula 3.4: Desfazer e refazer</h1>
+    </header>
+    <nav id="sidebar"></nav>
+    <main>
+        <section class="lesson-content">
+            <h2>Desfazer e Refazer Ações</h2>
+            
+            <h3>Desfazer (Ctrl+Z)</h3>
+            <p>Desfaz a última ação realizada. Pode ser usado múltiplas vezes para voltar várias ações.</p>
+            
+            <h3>Refazer (Ctrl+Y)</h3>
+            <p>Refaz a ação que foi desfeita. Útil quando você desfez algo por engano.</p>
+            
+            <h3>Botões na barra de ferramentas</h3>
+            <p>Ícones de seta curva para esquerda (desfazer) e direita (refazer) na barra de acesso rápido.</p>
+            
+            <div class="example">
+                <h4>Exemplo:</h4>
+                <p>Você deletou um texto por engano. Pressione Ctrl+Z imediatamente para recuperá-lo.</p>
+            </div>
+            
+            <div class="exercise">
+                <h4>Exercício:</h4>
+                <p>Digite algumas frases, depois use desfazer para remover ações uma por uma.</p>
+            </div>
+            
+            <div class="navigation">
+                <a href="aula3-3.html">Aula Anterior</a>
+                <a href="../modulo4/index.html">Próximo Módulo</a>
+            </div>
+        </section>
+    </main>
+    <footer><p>&copy; 2026</p></footer>
+    <script src="../../assets/js/main.js"></script>
+    <script src="../../assets/js/progress.js"></script>
+    <script>
+        document.querySelector('.navigation a:last-child').addEventListener('click', function() {
+            markLessonComplete('3-4');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+{
+  "modulos": [
+    {
+      "id": 1,
+      "titulo": "Introdução ao Word",
+      "aulas": [
+        {
+          "id": "1-1",
+          "titulo": "O que é o Microsoft Word",
+          "conteudo": "O Microsoft Word é um processador de texto desenvolvido pela Microsoft. Ele permite criar, editar e formatar documentos de texto de forma fácil e intuitiva. É amplamente usado em escritórios, escolas e residências para escrever cartas, relatórios, currículos e muito mais."
+        },
+        {
+          "id": "1-2",
+          "titulo": "Para que ele serve",
+          "conteudo": "O Word serve para criar documentos de texto ricos, com formatação avançada, imagens, tabelas e muito mais. É ideal para redação de textos acadêmicos, profissionais e pessoais."
+        },
+        {
+          "id": "1-3",
+          "titulo": "Interface básica",
+          "conteudo": "A interface do Word inclui a Faixa de Opções (Ribbon), barra de ferramentas, área de trabalho e barra de status. Vamos explorar cada parte."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Primeiros Passos",
+      "aulas": [
+        {
+          "id": "2-1",
+          "titulo": "Criar, abrir e salvar documentos",
+          "conteudo": "Para criar um novo documento, clique em 'Arquivo' > 'Novo'. Para abrir, 'Arquivo' > 'Abrir'. Para salvar, 'Arquivo' > 'Salvar'."
+        },
+        {
+          "id": "2-2",
+          "titulo": "Salvar vs Salvar Como",
+          "conteudo": "Salvar atualiza o documento existente. Salvar Como cria uma cópia com novo nome ou local."
+        },
+        {
+          "id": "2-3",
+          "titulo": "Formatos de arquivo",
+          "conteudo": "DOCX é o formato padrão. Também suporta PDF, DOC, RTF, etc."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Edição de Texto",
+      "aulas": [
+        {
+          "id": "3-1",
+          "titulo": "Digitação básica",
+          "conteudo": "Clique na área de trabalho e comece a digitar. O cursor indica onde o texto aparecerá."
+        },
+        {
+          "id": "3-2",
+          "titulo": "Seleção de texto",
+          "conteudo": "Clique e arraste para selecionar texto. Use Shift + setas para seleção precisa."
+        },
+        {
+          "id": "3-3",
+          "titulo": "Copiar, colar e recortar",
+          "conteudo": "Ctrl+C para copiar, Ctrl+V para colar, Ctrl+X para recortar."
+        },
+        {
+          "id": "3-4",
+          "titulo": "Desfazer e refazer",
+          "conteudo": "Ctrl+Z para desfazer, Ctrl+Y para refazer."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "titulo": "Formatação de Texto",
+      "aulas": [
+        {
+          "id": "4-1",
+          "titulo": "Fonte, tamanho e cor",
+          "conteudo": "Na aba Página Inicial, selecione fonte, tamanho e cor."
+        },
+        {
+          "id": "4-2",
+          "titulo": "Negrito, itálico e sublinhado",
+          "conteudo": "Use os botões B, I, U na barra de ferramentas."
+        },
+        {
+          "id": "4-3",
+          "titulo": "Alinhamento",
+          "conteudo": "Botões para alinhar à esquerda, centro, direita e justificado."
+        },
+        {
+          "id": "4-4",
+          "titulo": "Espaçamento entre linhas",
+          "conteudo": "Na aba Página Inicial, clique em 'Espaçamento entre linhas'."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "titulo": "Parágrafos e Listas",
+      "aulas": [
+        {
+          "id": "5-1",
+          "titulo": "Recuo de parágrafo",
+          "conteudo": "Use os botões de recuo na barra de ferramentas."
+        },
+        {
+          "id": "5-2",
+          "titulo": "Listas com marcadores",
+          "conteudo": "Clique no botão de marcadores para criar listas."
+        },
+        {
+          "id": "5-3",
+          "titulo": "Listas numeradas",
+          "conteudo": "Use o botão de numeração para listas ordenadas."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "titulo": "Inserção de Elementos",
+      "aulas": [
+        {
+          "id": "6-1",
+          "titulo": "Imagens",
+          "conteudo": "Aba Inserir > Imagens para adicionar fotos."
+        },
+        {
+          "id": "6-2",
+          "titulo": "Tabelas",
+          "conteudo": "Aba Inserir > Tabela para criar tabelas."
+        },
+        {
+          "id": "6-3",
+          "titulo": "Formas",
+          "conteudo": "Aba Inserir > Formas para adicionar elementos gráficos."
+        },
+        {
+          "id": "6-4",
+          "titulo": "Links",
+          "conteudo": "Aba Inserir > Link para adicionar hyperlinks."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "titulo": "Layout de Página",
+      "aulas": [
+        {
+          "id": "7-1",
+          "titulo": "Margens",
+          "conteudo": "Aba Layout da Página > Margens para ajustar."
+        },
+        {
+          "id": "7-2",
+          "titulo": "Orientação",
+          "conteudo": "Retrato ou Paisagem na aba Layout da Página."
+        },
+        {
+          "id": "7-3",
+          "titulo": "Quebra de página",
+          "conteudo": "Ctrl+Enter para inserir quebra de página."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "titulo": "Revisão e Ortografia",
+      "aulas": [
+        {
+          "id": "8-1",
+          "titulo": "Verificação ortográfica",
+          "conteudo": "O Word verifica automaticamente erros de ortografia."
+        },
+        {
+          "id": "8-2",
+          "titulo": "Comentários",
+          "conteudo": "Aba Revisar > Novo Comentário para adicionar notas."
+        },
+        {
+          "id": "8-3",
+          "titulo": "Controle de alterações",
+          "conteudo": "Aba Revisar > Controlar Alterações para rastrear edições."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "titulo": "Exportação e Impressão",
+      "aulas": [
+        {
+          "id": "9-1",
+          "titulo": "Salvar em PDF",
+          "conteudo": "Arquivo > Salvar Como > PDF."
+        },
+        {
+          "id": "9-2",
+          "titulo": "Configuração de impressão",
+          "conteudo": "Arquivo > Imprimir para configurar e imprimir."
+        }
+      ]
+    }
+  ]
+}
